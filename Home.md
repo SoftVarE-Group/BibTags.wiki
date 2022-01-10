@@ -1,9 +1,11 @@
 ## POLICIES
 - **Keys are formatted** using author names, publication venue, and year of publication: `<author abbreviation>:<venue><year>`. For example a paper published at `ICSE` in `2005` by `Alice Agda` and `Bob Busy` would have the key `AB:ICSE05`. In the following each key element is explained:
-  - `<author abreviation>`:
+  - `<author abbreviation>`:
     - If the entry is a thesis: `<author abbreviation>` = <last name of author>. In case of a key conflict use `<author abbreviation> = <last name of author><first latter of first name of author>`
     - If entry has <=4 authors: `<author abbreviation>` = `<first latter of last name of author 1><first latter of last name of author 2>...`
     - If the entry has >4 authors: `<author abbreviation>` = `<first latter of last name of author 1><first latter of last name of author 2><first latter of last name of author 3>+`
+  - `<venue>`: Each venue has an abbreviation (e.g., `ICSE`, `SoSym`, `ESECFSE`). These abbreviations are defined in `MYabrv.bib` and `MYshort.bib`. If a venue you encounter is not contained in these files, please add it (sorted in ascending alphabetic order). Use this abbreviation as the `<venue>` value.
+  - `<year>`: Short version of the year the entry was published in. It has only two digits, ommiting the first two of a year number (i.e., `96` fir 1996 and `05` for 2005). If you get old enough to find a redundancy caused by this two-digit abbreviation: congratulations.
 - **If a journal does not have an official abbreviation** of letters only we still use our custom abbreviation for MYshort.bib. For example, the _Journal on Software Maintenance: Research and Practice_ should be abbreviated _J. Softw. Maint: Res. Pract._ but not by its variable name `JSMRP` we invented. Still, we abbreviate it in MYshort with `@String{JSMRP = "JSMRP"}` for consistency.
 - **If you detect an ill-formed key**, please update it. Leave a note that you did so including the previous key such that authors of papers using the old key can quickly find the updated key:
     ```tex
