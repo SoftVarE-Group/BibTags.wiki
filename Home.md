@@ -17,8 +17,10 @@
     ...
     ```
 - **The month of a thesis entry** is the month of the defense (because publication of a thesis might happen much later).
-
-## DOs
+- **Publication of theses** may be indicated in three ways:
+  - If the thesis is already published, add DOI and URL. The URL should directly point to the PDF.
+  - If the thesis is not published and should not be published, add `% will not be published` as a comment above the entry.
+  - If the thesis is not published but should be published, add `note = {To appear}`.
 - **Maintain consistent order of attributes** of entries. If you want to add a new entry, a good strategy is to copy an existing entry of the same type and adapt it.
 - **Add `type` for bachelor, master, and project thesis**. These theses should be specified as `@mastersthesis` as it is the only bibtex entry type for thesis (apart from `@phdthesis`). Distinguish between different types of thesis by using `type = {Bachelor's Thesis}`, `type = {Master's Thesis}`, or `type = {Project Thesis}` respectively.
 - **For theses written in german** add `note = {In German}`.
