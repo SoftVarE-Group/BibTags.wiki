@@ -1,4 +1,5 @@
 ## POLICIES
+- **Maintain consistent order of attributes** of entries. If you want to add a new entry, a good strategy is to copy an existing entry of the same type and adapt it.
 - **Keys are formatted** using author names, publication venue, and year of publication: `<author abbreviation>:<venue><year>`. For example a paper published at `ICSE` in `2005` by `Alice Agda` and `Bob Busy` would have the key `AB:ICSE05`. In the following each key element is explained:
   - `<author abbreviation>`:
     - If the entry is a thesis: `<author abbreviation>` = `<last name of author>`. In case of a key conflict use `<author abbreviation>` = `<last name of author><first latter of first name of author>`
@@ -16,13 +17,12 @@
     	booktitle = ICSE,
     ...
     ```
-- **Maintain consistent order of attributes** of entries. If you want to add a new entry, a good strategy is to copy an existing entry of the same type and adapt it.
 
 ### Policies for Theses
 
-- **Keys** of thesis are formatted according to the formatting rules described above.
+- **Keys** of theses are formatted according to the formatting rules described above.
 - **The month of a thesis entry** is the month of the defense (because publication of a thesis might happen much later).
-- **Publication of theses** may be indicated in three ways:
+- **Publication status of theses** should be indicated in exactly one of the following three ways:
   - If the thesis is already published, add DOI and URL. The URL should directly point to the PDF.
   - If the thesis is not published and should not be published, add `% will not be published` as a comment above the entry.
   - If the thesis is not published but should be published, add `note = {To appear}`.
